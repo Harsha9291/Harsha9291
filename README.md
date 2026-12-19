@@ -1,88 +1,127 @@
-<div align="center">
+# Harsh Gond | Full Stack Developer
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4C1D95,100:06B6D4&height=220&section=header&text=Harsh%20Gond&fontSize=60&fontColor=FFFFFF&fontAlignY=40&desc=Full%20Stack%20Developer&descSize=20&descAlignY=62&animation=fadeIn" width="100%" alt="Harsh Gond - Full Stack Developer" />
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,60:3B0A12,100\:B1122B&height=200&section=header&text=Harsh%20Gond&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20React%20Native&descSize=18&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:0A0A0A,60:3B0A12,100\:B1122B\&height=200\&section=header\&text=Harsh%20Gond\&fontSize=56\&fontColor=FFFFFF\&fontAlignY=38\&desc=Full%20Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20React%20Native\&descSize=18\&descAlignY=60)" width="100%" alt="Harsh Gond"/>
+\</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=MERN+Stack+Developer;React+Native+App+Developer;Building+Scalable+SaaS+Products;Clean+Code.+Great+UI%2FUX." alt="Typing animation" />
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Experience-1%2B%20Year-B1122B?style=for-the-badge&labelColor=0A0A0A](https://img.shields.io/badge/Experience-1%2B%20Year-B1122B?style=for-the-badge\&labelColor=0A0A0A)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Projects-10%2B-B1122B?style=for-the-badge&labelColor=0A0A0A](https://img.shields.io/badge/Projects-10%2B-B1122B?style=for-the-badge\&labelColor=0A0A0A)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Location-India-B1122B?style=for-the-badge&labelColor=0A0A0A](https://img.shields.io/badge/Location-India-B1122B?style=for-the-badge\&labelColor=0A0A0A)"/>
+\</p>
 
-<br />
+\<p align="center">
+&#x20; \<b>Building scalable web applications, powerful backend systems and cross-platform mobile experiences.\</b>
+\</p>
 
-<img src="https://img.shields.io/badge/Experience-1%2B_Year-06B6D4?style=for-the-badge&labelColor=0D1117" alt="Experience" />
-<img src="https://img.shields.io/badge/Projects-10%2B-8B5CF6?style=for-the-badge&labelColor=0D1117" alt="Projects" />
-<img src="https://img.shields.io/badge/Based_in-India-06B6D4?style=for-the-badge&labelColor=0D1117" alt="Location" />
+---
 
-<br /><br />
+## About Me
 
-<a href="https://www.linkedin.com/in/harsh-gond-06163a298/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:harshharsh815000@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/Harsha9291?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+Hi, I'm **Harsh Gond**, a Full Stack Developer from India with 1+ year of hands-on development experience.
 
-</div>
+I specialize in the MERN stack, Next.js and React Native, building modern web applications, mobile apps, REST APIs and scalable backend systems.
 
-<br />
+I have worked on multiple real-world projects involving SaaS platforms, multi-tenant architecture, authentication, payment integrations, database management and cloud deployment.
 
-## 👋 About Me
+- Developing full-stack applications using React, Next.js and Node.js.
+- Building cross-platform mobile applications using React Native.
+- Designing scalable REST APIs and backend architectures.
+- Working with MongoDB, PostgreSQL and Prisma ORM.
+- Integrating Firebase, Razorpay, PayU and third-party services.
+- Deploying applications using AWS, Docker and modern hosting platforms.
 
-I'm a **Full Stack Developer** from India. I build products end to end: scalable REST APIs, multi-tenant SaaS platforms and cross-platform mobile apps that look great and perform well.
+**Currently Exploring:** System Design, Advanced Backend Architecture, Three.js, GSAP and 3D Web Experiences.
 
-| | |
-| :-- | :-- |
-| 🚀 **Building** | Web and mobile apps with React, Next.js and React Native |
-| ⚙️ **Engineering** | Backend systems and REST APIs with Node.js and Express |
-| 🔐 **Integrating** | Authentication, payment gateways and push notifications |
-| 🌱 **Exploring** | System Design, Scalable Backend Architecture, Advanced 3D Web Experiences |
+> Build. Learn. Improve. Repeat.
 
-> 💡 *Build. Learn. Improve. Repeat.*
+---
 
-<br />
+## Tech Stack & Tools
 
-## 🛠️ Tech Stack
+### Frontend Development
 
-<div align="center">
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,redux&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,redux\&theme=dark)"/>
+\</p>
 
-**Frontend**
+### Backend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,redux&theme=dark" alt="Frontend" />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma\&theme=dark)"/>
+\</p>
 
-**Backend**
+### Mobile App Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma&theme=dark" alt="Backend" />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,androidstudio&theme=dark](https://skillicons.dev/icons?i=react,androidstudio\&theme=dark)"/>
+\</p>
 
-**Mobile**
+### Database, Cloud & DevOps
 
-<img src="https://skillicons.dev/icons?i=react,androidstudio&theme=dark" alt="Mobile" />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,figma,vercel,netlify&theme=dark](https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,figma,vercel,netlify\&theme=dark)"/>
+\</p>
 
-**DevOps & Tools**
+### Additional Technologies
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,figma,vercel,netlify&theme=dark" alt="DevOps and Tools" />
+- **Authentication:** Firebase Authentication, Google Sign-In
+- **Payments:** Razorpay, PayU
+- **Notifications:** Firebase Cloud Messaging
+- **Backend:** REST APIs, JWT, Middleware
+- **Architecture:** Multi-Tenant SaaS, Subdomain-Based Systems
+- **Deployment:** AWS EC2, Docker, PM2
 
-<br />
+---
 
-<sub>Also: REST APIs · Firebase · Razorpay · PayU</sub>
+## What I Build
 
-</div>
+| Area                | Expertise               |
+| ------------------- | ----------------------- |
+| Web Development     | React.js, Next.js       |
+| Mobile Development  | React Native            |
+| Backend Development | Node.js, Express.js     |
+| Database Management | MongoDB, PostgreSQL     |
+| ORM                 | Prisma                  |
+| API Development     | REST APIs, JWT          |
+| Payment Integration | Razorpay, PayU          |
+| Cloud & Deployment  | AWS, Docker             |
+| UI Development      | Tailwind CSS, Bootstrap |
 
-<br />
+---
 
-## 📊 GitHub Activity
+## Development Focus
 
-<p align="center">
-  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
-  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages" />
-</p>
+- Scalable and maintainable application architecture.
+- Multi-tenant SaaS application development.
+- Secure authentication and authorization.
+- Payment gateway and third-party API integration.
+- Responsive UI/UX and cross-platform development.
+- Performance optimization and production deployment.
 
-<p align="center">
-  <img height="180" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositories per language" />
-  <img height="180" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" />
-</p>
+---
 
-<br />
+## GitHub Statistics
 
-<div align="center">
+\<p align="center">
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Harsha9291&show_icons=true&rank_icon=github&bg_color=0A0A0A&title_color=B1122B&icon_color=B1122B&text_color=E5E5E5&border_color=3B0A12](https://github-readme-stats.vercel.app/api?username=Harsha9291\&show_icons=true\&rank_icon=github\&bg_color=0A0A0A\&title_color=B1122B\&icon_color=B1122B\&text_color=E5E5E5\&border_color=3B0A12)"/>
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Harsha9291&layout=compact&bg_color=0A0A0A&title_color=B1122B&text_color=E5E5E5&border_color=3B0A12](https://github-readme-stats.vercel.app/api/top-langs/?username=Harsha9291\&layout=compact\&bg_color=0A0A0A\&title_color=B1122B\&text_color=E5E5E5\&border_color=3B0A12)"/>
+\</p>
 
-### 🤝 Let's build something great together
+---
 
-<a href="mailto:harshharsh815000@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-06B6D4?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hello" /></a>
+## Featured Projects
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4C1D95,100:0D1117&height=100&section=footer" width="100%" alt="" />
+\<p align="center">   \<a href="[https://github.com/Harsha9291?tab=repositories](https://github.com/Harsha9291?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore%20My%20Projects-B1122B?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A](https://img.shields.io/badge/Explore%20My%20Projects-B1122B?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=0A0A0A)"/>   \</a> \</p>
 
-</div>
+---
+
+## Let's Connect
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/harsh-gond-06163a298/](https://www.linkedin.com/in/harsh-gond-06163a298/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=B1122B](https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge\&logo=linkedin\&logoColor=B1122B)"/>   \</a>   \<a href="mailto\:harshharsh815000\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=B1122B](https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge\&logo=gmail\&logoColor=B1122B)"/>   \</a>   \<a href="[https://github.com/Harsha9291](https://github.com/Harsha9291)">     \<img src="[https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=B1122B](https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge\&logo=github\&logoColor=B1122B)"/>   \</a> \</p>
+
+\<p align="center">   \<i>Turning ideas into functional, scalable and impactful digital products.\</i> \</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:B1122B,60:3B0A12,100:0A0A0A&height=90&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:B1122B,60:3B0A12,100:0A0A0A\&height=90\&section=footer)" width="100%"/>
+\</p>
